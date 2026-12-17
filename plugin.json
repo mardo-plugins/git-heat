@@ -1,0 +1,38 @@
+{
+  "api": 1,
+  "minMardo": "1.2.9",
+  "id": "mardo.git-heat",
+  "name": "Git Heat",
+  "version": "0.9.0",
+  "main": "main.js",
+  "scope": "editor",
+  "documents": ["*"],
+  "permissions": ["exec:git"],
+  "description": "Uncommitted Git diff bars and live edit-churn thermal glow inside the line-numbers gutter — hot areas brighten as you revise them before committing, drawn natively with zero WebKit.",
+  "commands": [
+    {"id": "refresh", "title": "Git Heat: Refresh Git Diff"},
+    {"id": "reset-heat", "title": "Git Heat: Reset File Heat"}
+  ],
+  "settings": [
+    {
+      "id": "visibility",
+      "title": "Show heat bars",
+      "type": "choice",
+      "choices": ["Line Numbers Gutter", "Source Code Only"],
+      "default": "Line Numbers Gutter"
+    },
+    {
+      "id": "glow",
+      "title": "Thermal glow",
+      "type": "choice",
+      "choices": ["On", "Subtle", "Off"],
+      "default": "On"
+    },
+    {
+      "id": "showStatus",
+      "title": "Show uncommitted summary in status bar",
+      "type": "boolean",
+      "default": true
+    }
+  ]
+}

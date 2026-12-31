@@ -3,7 +3,7 @@
   "minMardo": "1.2.9",
   "id": "mardo.git-heat",
   "name": "Git Heat",
-  "version": "0.9.0",
+  "version": "0.9.1",
   "main": "main.js",
   "scope": "editor",
   "documents": ["*"],
@@ -11,7 +11,10 @@
   "description": "Uncommitted Git diff bars and live edit-churn thermal glow inside the line-numbers gutter — hot areas brighten as you revise them before committing, drawn natively with zero WebKit.",
   "commands": [
     {"id": "refresh", "title": "Git Heat: Refresh Git Diff"},
-    {"id": "reset-heat", "title": "Git Heat: Reset File Heat"}
+    {"id": "reset-heat", "title": "Git Heat: Reset File Heat"},
+    {"id":"hotspots","title":"Git Heat: Review Repository Hotspots"},
+    {"id":"line-churn","title":"Git Heat: Trace Selected Lines at HEAD"},
+    {"id":"history-heat","title":"Git Heat: Toggle Committed Line Frequency"}
   ],
   "settings": [
     {
@@ -27,6 +30,12 @@
       "type": "choice",
       "choices": ["On", "Subtle", "Off"],
       "default": "On"
+    },
+    {
+      "id": "showRecency",
+      "title": "Show commit age in Source Code",
+      "type": "boolean",
+      "default": false
     },
     {
       "id": "showStatus",
